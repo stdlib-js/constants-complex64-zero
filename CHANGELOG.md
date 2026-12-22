@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`0cc0a2b`](https://github.com/stdlib-js/stdlib/commit/0cc0a2b045250f9949f9f4be477356596afadf80) - **docs:** improve doctests for complex number instances in `constants/complex64/zero` [(#17735)](https://github.com/stdlib-js/stdlib/pull/17735) _(by Aftab Alam)_
 -   [`6c6ac62`](https://github.com/stdlib-js/stdlib/commit/6c6ac629e785f620df16599efbacb2ab0ee71b56) - **docs:** improve doctests for complex number typed arrays in `constants` [(#11979)](https://github.com/stdlib-js/stdlib/pull/11979) _(by Karan Anand)_
 
 </details>
@@ -24,8 +25,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Aftab Alam
 -   Karan Anand
 
 </section>
